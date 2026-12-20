@@ -1,14 +1,14 @@
 import type { CodeNightMeta } from "@/lib/content/schema";
 
 /**
- * Code Night's title, blurb and parts, in reading order. The notes are MDX
- * files in content/code-night/<slug>/index.mdx and name their part in
- * frontmatter `section`; the build fails on a name that is not listed here.
+ * Code Night's title, blurb and parts. The notes are MDX files in
+ * content/code-night/<slug>/index.mdx and name their part in frontmatter
+ * `section`, in any release order; the build fails on a name that is not
+ * listed here. The order of this list is the order of the part filters.
  */
 export const CODE_NIGHT: CodeNightMeta = {
   title: "کدنایت",
-  description:
-  "هر شب، کشف گوشه‌ای تازه از دنیای کامپیوتر",
+  description: "هر شب، کشف گوشه‌ای تازه از دنیای کامپیوتر",
   // What "learn this note with AI" tells the AI before the whole note. A note
   // can add to it with frontmatter `aiPrompt`; lib/code-night/ai.ts assembles
   // the prompt.
